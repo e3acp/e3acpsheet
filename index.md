@@ -2,6 +2,9 @@
 ## HPL Sheets Manufacturers in India: Choosing Quality and Durability
 The appearance of a building says a lot about its architectural character. Whether it is a luxury residence, corporate office or commercial complex, choosing the right surface material can make a noticeable difference. This is where HPL sheets have become a popular choice among architects, builders and homeowners.
 
+<img width="700" height="400" alt="E3 ACP" src="https://github.com/user-attachments/assets/a6b4fd8c-d13f-4e67-be76-004f9953c3ef" />
+
+
 When comparing manufacturers of HPL in India, consider product quality, surface finish, weather resistance, design availability and technical support. A reliable manufacturer can help you achieve the desired architectural appearance without compromising long-term performance or exceeding your project budget.
 
 # What Makes HPL Sheets a Popular Architectural Material?
